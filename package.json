@@ -1,0 +1,18 @@
+{
+  "name": "feishu-solo-bridge",
+  "version": "1.0.0",
+  "description": "飞书 ↔ SOLO 双向桥接服务 - 部署在 Vercel 上，作为 MCP Server 供 SOLO 连接，同时接收飞书 Webhook 事件",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "express": "^4.21.0"
+  },
+  "devDependencies": {
+    "vercel": "^39.0.0"
+  }
+}
